@@ -1,19 +1,14 @@
 {
     "name": "@types/micromatch",
-    "version": "4.0.2",
+    "version": "4.0.9",
     "description": "TypeScript definitions for micromatch",
     "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/micromatch",
     "license": "MIT",
     "contributors": [
         {
-            "name": "glen-84",
-            "url": "https://github.com/glen-84",
-            "githubUsername": "glen-84"
-        },
-        {
             "name": "vemoo",
-            "url": "https://github.com/vemoo",
-            "githubUsername": "vemoo"
+            "githubUsername": "vemoo",
+            "url": "https://github.com/vemoo"
         }
     ],
     "main": "",
@@ -27,6 +22,6 @@
     "dependencies": {
         "@types/braces": "*"
     },
-    "typesPublisherContentHash": "aa73fcf25cafecfd5cefd6eb4ecddee335626d57af866b674e9a3ca84476a964",
-    "typeScriptVersion": "3.6"
+    "typesPublisherContentHash": "76a7680b6c561782704511f14e1ccbd7c0378c047a3b0344a0bf20a3f8bcb8b4",
+    "typeScriptVersion": "4.8"
 }

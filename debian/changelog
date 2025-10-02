@@ -1,3 +1,22 @@
+node-micromatch (4.0.7+~4.0.9-1) unstable; urgency=medium
+
+  * Team upload
+  * New upstream version, updates TS declarations
+
+ -- Yadd <yadd@debian.org>  Tue, 02 Jul 2024 16:05:19 +0400
+
+node-micromatch (4.0.7+~4.0.7-1) unstable; urgency=medium
+
+  * Team upload
+  * Update lintian override info format in d/source/lintian-overrides
+    on line 2-5
+  * Set upstream metadata fields: Bug-Database, Bug-Submit, Repository-Browse
+  * Declare compliance with policy 4.7.0
+  * New upstream version 4.0.7+~4.0.7
+  * Fix ReDoS (Closes: #1071631, CVE-2024-4067)
+
+ -- Yadd <yadd@debian.org>  Wed, 29 May 2024 11:46:27 +0400
+
 node-micromatch (4.0.5+~4.0.2-1) unstable; urgency=medium
 
   * Team upload
